@@ -1,0 +1,175 @@
+﻿Id,Label,origin_region,short_region,focus_group,birthplace_or_origin,highest_office,consul_year,is_correspondent,letters_addressed_count,is_also_tacitus_delator,degree,weighted_degree,latitude,longitude,coordinate,pleiades_uri,pir_ref
+PLIN_SEN_133,"Plinius (L. f. Ouf. Caecilius) Secundus, C.",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Comum,Consul suffectus,100,No,0,No,53,112,45.81192,9.085784,"45.811920,9.085784",https://pleiades.stoa.org/places/383627,PIR P 0490
+PLIN_SEN_168,"Traianus, (M. Ulpius)",Hispania,Hispania,Other / Unknown,Italica,Consul,,No,0,No,34,38,37.44186,-6.043912,"37.441860,-6.043912",https://pleiades.stoa.org/places/256231,
+PLIN_SEN_055,"Cornelius Tacitus (Ca[], P.?)",Gallia Narbonensis,Gaul,Gaul (Gallia),Gallia Narbonensis,Consul suffectus,97,Yes,10,No,25,35,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,PIR C 1467
+PLIN_SEN_126,"(Neratius) Priscus, (L.)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Saepinum,Consul suffectus,97,Yes,2,No,26,34,41.433541,14.617557,"41.433541,14.617557",https://pleiades.stoa.org/places/433073,
+PLIN_SEN_060,Domitianus,Hispania,Hispania,Other / Unknown,Hispania (Tarraco),Quaestor,,No,0,No,29,32,41.116892,1.258338,"41.116892,1.258338",https://pleiades.stoa.org/places/246349,
+PLIN_SEN_047,Catilius (Cn. f. [Cl]u.) Severus,Greek East,Greek East,Other / Unknown,Apamea (Bithynia),Consul suffectus,96,Yes,1,No,29,30,40.614722,29.708333,"40.614722,29.708333",https://pleiades.stoa.org/places/511157,PIR C 0194
+PLIN_SEN_048,"Cicero, M. Tullius",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),63 BC,No,0,No,24,26,,,,,
+PLIN_SEN_020,"Asinius Pollio, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,40 BC,No,0,No,23,25,,,,,PIR A 1241
+PLIN_SEN_086,"Julius Bassus, (C.), proconsul of Pontus-Bithynia ca. AD 100-101 his trial for corruption, and defence by P. described a",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Italia Transpadana,Consul suffectus,105,No,0,No,22,23,45.463746,9.18806,"45.463746,9.188060",https://pleiades.stoa.org/places/383706,PIR I 0205
+PLIN_SEN_114,"Marius Priscus, former proconsul of Africa",Hispania,Hispania,Other / Unknown,Baetica (Corduba),Proconsul,,No,0,No,21,23,37.884683,-4.779171,"37.884683,-4.779171",https://pleiades.stoa.org/places/256128,PIR M 0315
+PLIN_SEN_013,"(Aquillius) Regulus, M.",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,Yes,19,21,,,,,PIR A 1005
+PLIN_SEN_167,Titius (?) Homullus iv9.15 (both names) and,Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,102,No,0,No,18,20,,,,,PIR T1 0198
+PLIN_SEN_181,"Verginius Rufus, (L.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Mediolanum,Consul ordinarius,63,No,0,No,18,19,45.463746,9.18806,"45.463746,9.188060",https://pleiades.stoa.org/places/383706,PIR V1 0284
+PLIN_SEN_088,"(Julius P.f. Hor.) Cornutus Tertullus, (C.)",Greek East,Greek East,Other / Unknown,Perge,Consul suffectus,100,Yes,2,No,16,19,36.964466,30.853259,"36.964466,30.853259",https://pleiades.stoa.org/places/639048,PIR I 0408
+PLIN_SEN_137,"Pomponius Bassus, (T.)",Hispania,Hispania,Other / Unknown,Hispania (Tarraco),Consul suffectus,100,Yes,3,No,15,18,41.116892,1.258338,"41.116892,1.258338",https://pleiades.stoa.org/places/246349,PIR P 0705
+PLIN_SEN_027,"Baebius Macer, (Q.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Italia Transpadana,Consul suffectus,103,Yes,2,No,16,17,45.463746,9.18806,"45.463746,9.188060",https://pleiades.stoa.org/places/383706,PIR B 0021
+PLIN_SEN_053,"Cornelius (C. f. Vot.) Minicianus, (C.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Bergomum,Quaestor,,Yes,5,No,13,17,45.694909,9.669949,"45.694909,9.669949",https://pleiades.stoa.org/places/383589,PIR C 1406
+PLIN_SEN_032,Caecilius Celer,Unknown,Unknown,Other / Unknown,Unknown,Proconsul,,Yes,1,No,15,17,,,,,PIR C 0028
+PLIN_SEN_142,"Quintilianus, (M. Fabius) the teacher of oratory",Greek East,Greek East,Other / Unknown,Alexandria,Quaestor,,Yes,1,No,15,16,31.201435,29.909773,"31.201435,29.909773",https://pleiades.stoa.org/places/727070,PIR F 0059
+PLIN_SEN_147,"Salvius (C.f. Vel.) Liberalis (Nonius Bassus, C.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,81,No,0,No,15,16,,,,,PIR S 0138
+PLIN_SEN_185,"Voconius Romanus, (C. Licinius Marinus)",Hispania,Hispania,Other / Unknown,Saguntum,Quaestor,,Yes,6,No,8,15,38.028219,-3.10185,"38.028219,-3.101850",https://pleiades.stoa.org/places/266029,PIR L 0210
+PLIN_SEN_025,"(Avidius) Nigrinus, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,110,No,0,No,14,14,,,,,PIR A 1408
+PLIN_SEN_092,(Julius) Sabinus,Gallia Narbonensis,Gaul,Gaul (Gallia),Gallia Narbonensis,Consul II/III,90,Yes,5,No,9,14,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,PIR I 0631
+PLIN_SEN_035,"Caelius (Rufus, M.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,102,No,0,No,14,14,,,,,PIR E 0083
+PLIN_SEN_166,"Thrasea (Paetus, P. Clodius) {cos. suff. 56), Stoic senator",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,56,No,0,No,13,13,,,,,
+PLIN_SEN_178,"Valerius Paulinus, (C.)",Gallia Narbonensis,Gaul,Gaul (Gallia),Forum Iulii,Consul suffectus,107,Yes,4,No,10,13,43.432829,6.736035,"43.432829,6.736035",https://pleiades.stoa.org/places/157836,PIR V1 0107
+PLIN_SEN_083,Hostilius Firminus,Unknown,Unknown,Other / Unknown,Unknown,Legatus Augusti,,No,0,No,11,12,,,,,PIR H 0225
+PLIN_SEN_120,"Minicius (L.f. Pap.) Fundanus, (C.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Ticinum,Consul suffectus,107,Yes,4,No,9,12,45.185899,9.156562,"45.185899,9.156562",https://pleiades.stoa.org/places/383798,PIR M 0612
+PLIN_SEN_089,"Julius Ferox, (Ti.)",Gallia Narbonensis,Gaul,Gaul (Gallia),Gallia Narbonensis,Consul,,No,0,No,12,12,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,
+PLIN_SEN_050,"Corellius Rufus, (Q.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Laus Pompeia,Consul suffectus,78,No,0,No,11,12,46.02871,8.357751,"46.028710,8.357751",https://pleiades.stoa.org/places/383692,PIR C 1294
+PLIN_SEN_043,"Calvisius Rufus, C., from Comum",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Comum,Legatus Augusti,,Yes,2,No,10,11,45.81192,9.085784,"45.811920,9.085784",https://pleiades.stoa.org/places/383627,PIR C 0349
+PLIN_SEN_169,"Tuccius Cerialis, (?M.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,90,Yes,1,No,11,11,,,,,PIR T1 0266
+PLIN_SEN_175,"Ummidius Quadratus (Sertorius Severus, C.)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Casinum / Campania,Consul suffectus,118,Yes,1,No,11,11,41.086092,14.250207,"41.086092,14.250207",https://pleiades.stoa.org/places/432754,PIR A 0696
+PLIN_SEN_118,"Metilius (MSS: 'Maecilius') (Sabinus) Nepos, (P.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Novaria,Consul suffectus,103,Yes,4,No,7,11,45.445082,8.618661,"45.445082,8.618661",https://pleiades.stoa.org/places/383717,PIR M 0042
+PLIN_SEN_110,"Lucceius Albinus, (Cn.)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Cumae,Consul suffectus,,Yes,1,No,11,11,40.84795,14.056381,"40.847950,14.056381",https://pleiades.stoa.org/places/432808,PIR L 0354
+PLIN_SEN_090,"Julius Frontinus, (Sex.)",Gallia Narbonensis,Gaul,Gaul (Gallia),Gallia Narbonensis,Quaestor,,No,0,No,10,10,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,
+PLIN_SEN_151,"Sempronius Rufus, (T.?) (?the cos. Stiff. 113) (FO)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,113,Yes,2,No,9,10,,,,,PIR S 0364
+PLIN_SEN_052,"(Cornelius) Lentulus Gaetulicus, (Cn.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,26,No,0,No,10,10,,,,,PIR C 1390
+PLIN_SEN_098,"Junius Mauricus, Stoic senator",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Brixia,Quaestor,,Yes,2,No,7,10,45.539773,10.223135,"45.539773,10.223135",https://pleiades.stoa.org/places/383603,PIR I 0771
+PLIN_SEN_082,"Hortensius (Hortalus), Q.",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),69 BC,No,0,No,10,10,,,,,
+PLIN_SEN_054,Cornelius Priscus (Sex. Subrius Dexter L.),Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Patavium,Consul suffectus,104,No,0,No,10,10,45.409561,11.876975,"45.409561,11.876975",https://pleiades.stoa.org/places/393473,PIR C 1420
+PLIN_SEN_008,"Annaeus Seneca, (L.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,55,No,0,No,10,10,,,,,PIR P 0067
+PLIN_SEN_163,"Sulpicius (Rufus), Ser.",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),51 BC,No,0,No,10,10,,,,,PIR S1 0734
+PLIN_SEN_112,"(Lutatius) Catulus, Q.",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),102 BC,No,0,No,10,10,,,,,
+PLIN_SEN_036,"Calestrius Tiro, (T.?) (cognomen only in vil*",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Picenum (Firmum),Quaestor,,Yes,4,No,7,10,43.161077,13.716826,"43.161077,13.716826",https://pleiades.stoa.org/places/413135,PIR C 0222
+PLIN_SEN_134,"Pompeius Collega, (Sex.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,93,No,0,No,10,10,,,,,PIR P 0601
+PLIN_SEN_117,"Messa(l)la (Corvinus), M. (Valerius)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,31 BC,No,0,No,10,10,,,,,
+PLIN_SEN_028,Baebius Massa,Central & South Italy,Central/South Italy & Roma,Other / Unknown,Italia (Central),Proconsul,,No,0,Yes,9,10,43.69415,11.094951,"43.694150,11.094951",https://pleiades.stoa.org/places/1052,PIR B 0026
+PLIN_SEN_123,"(Mucius) Scaevola, Q.",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),95 BC,No,0,No,10,10,,,,,
+PLIN_SEN_183,"Vestricius Spurinna, (T.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Placentia,Consul suffectus,,Yes,2,No,8,9,45.052585,9.697665,"45.052585,9.697665",https://pleiades.stoa.org/places/383741,PIR V1 0308
+PLIN_SEN_108,"Licinius Nepos, (M.?) (?the cos. suff 127) (FO)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,127,No,0,No,7,9,,,,,PIR L 0220
+PLIN_SEN_085,Julius Atticus,Gallia Narbonensis,Gaul,Gaul (Gallia),Gallia Narbonensis,Quaestor,,Yes,1,No,9,9,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,PIR I 0189
+PLIN_SEN_079,"Herennius Pollio, (M. Annius)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,85,No,0,No,9,9,,,,,"AE 1975, 21"
+PLIN_SEN_144,"Rosianus Geminus (Laecan[ius Bassus?], T. Prifernius Sex. f. [QJuir. Paetus)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Trebula Mutuesca,Consul suffectus,,Yes,4,No,5,8,42.227849,12.868594,"42.227849,12.868594",https://pleiades.stoa.org/places/413350,PIR P 0938
+PLIN_SEN_095,"(Junius) Arulenus Rusticus, (Q.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Brixia,Consul suffectus,92,No,0,No,6,8,45.539773,10.223135,"45.539773,10.223135",https://pleiades.stoa.org/places/383603,PIR I 0730
+PLIN_SEN_010,Annius Severus,Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Comum,Quaestor,,Yes,1,No,8,8,45.81192,9.085784,"45.811920,9.085784",https://pleiades.stoa.org/places/383627,PIR A 0690
+PLIN_SEN_132,"(Pedanius) Fuscus Salinator, (Cn.)",Hispania,Hispania,Other / Unknown,Barcino,Consul ordinarius,118,Yes,3,No,5,8,41.387911,2.169911,"41.387911,2.169911",https://pleiades.stoa.org/places/246343,PIR P 0199
+PLIN_SEN_080,"Herennius Senecio, Stoic senator",Hispania,Hispania,Other / Unknown,Baetica (Corduba),Quaestor,,No,0,No,8,8,37.884683,-4.779171,"37.884683,-4.779171",https://pleiades.stoa.org/places/256128,PIR H 0128
+PLIN_SEN_165,"Terentius Junior, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Proconsul,,Yes,2,No,7,8,,,,,
+PLIN_SEN_015,"Arrius Antoninus, (Cn.)",Gallia Narbonensis,Gaul,Gaul (Gallia),Nemausus,Consul II/III,69,Yes,3,No,6,8,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,PIR A 1086
+PLIN_SEN_003,"Acilius (L.f. Quir.) Rufus, (L.)",Sicilia / Sardinia,Sicilia / Sardinia,Other / Unknown,Thermae Himeraeae,Consul suffectus,,No,0,No,7,7,37.985197,13.696254,"37.985197,13.696254",https://pleiades.stoa.org/places/462513,PIR A 0078
+PLIN_SEN_026,"Avidius Quietus, (T.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,93,No,0,No,7,7,,,,,PIR A 1410
+PLIN_SEN_129,Octavius Rufus,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,80,Yes,3,No,4,6,,,,,PIR O 0053
+PLIN_SEN_062,"Domitius Apollinaris, (L.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Vercellae,Consul suffectus,97,No,0,No,6,6,45.321094,8.426374,"45.321094,8.426374",https://pleiades.stoa.org/places/383815,PIR D 0152
+PLIN_SEN_177,"Valerius (P. f. Pomp.) Festus, (C. Calpetanus Rantius Quirinalis,)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Arretium,Consul suffectus,71,No,0,No,6,6,43.471274,11.863048,"43.471274,11.863048",https://pleiades.stoa.org/places/413032,PIR1 C 0184
+PLIN_SEN_139,"Pontius Allifanus, (L.)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Allifae,Proconsul,,Yes,2,No,5,6,41.334742,14.290452,"41.334742,14.290452",https://pleiades.stoa.org/places/419184380,PIR P 0794
+PLIN_SEN_106,"Libo (Rupilius) Frugi, (?L. Scribonius?)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,88,No,0,No,6,6,,,,,PIR L 0166
+PLIN_SEN_087,"Julius Candidus (Marius Celsus, Ti.)",Greek East,Greek East,Other / Unknown,Greek East (Pergamum),Senator (rank unspecified),,No,0,Yes,6,6,39.1325,27.184167,"39.132500,27.184167",https://pleiades.stoa.org/places/550812,
+PLIN_SEN_041,"(Calpurnius) Piso, (L.) (co5. ord. 57)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,,No,0,No,6,6,,,,,PIR C 0294
+PLIN_SEN_040,"(Calpurnius) Piso, L.",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,27,No,0,No,6,6,,,,,PIR C 0293
+PLIN_SEN_012,"Antonius, M.",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),99 BC,No,0,No,6,6,,,,,
+PLIN_SEN_135,"Pompeius Falco, (Q. Roscius Sex. f. Quir.) Murena (Coelius)",Sicilia / Sardinia,Sicilia / Sardinia,Other / Unknown,Sicilia (Syracusae),Consul suffectus,108,Yes,1,No,6,6,37.070079,15.283336,"37.070079,15.283336",https://pleiades.stoa.org/places/462503,PIR P 0602
+PLIN_SEN_140,Priscus (2),Central & South Italy,Central/South Italy & Roma,Other / Unknown,Umbria (Spoletium),Consul suffectus,108,Yes,2,No,3,6,42.745301,12.73839,"42.745301,12.738390",https://pleiades.stoa.org/places/413320,
+PLIN_SEN_171,Tuscilius Nominatus,Unknown,Unknown,Other / Unknown,Unknown,Quaestor,,No,0,No,5,6,,,,,PIR T1 0304
+PLIN_SEN_158,"Silius Italicus, (Ti. Catius Asconius)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Patavium,Consul ordinarius,68,No,0,Yes,6,6,45.409561,11.876975,"45.409561,11.876975",https://pleiades.stoa.org/places/393473,C1 0474
+PLIN_SEN_063,"Domitius Tullus, (Cn.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,109,No,0,No,6,6,,,,,PIR D 0167
+PLIN_SEN_184,"(Vettennius) Severus, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,107,Yes,2,No,5,6,,,,,
+PLIN_SEN_057,"Cremutius Ruso, (M. Petronius)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Umbria (Spoletium),Consul ordinarius,81,Yes,1,No,5,5,42.745301,12.73839,"42.745301,12.738390",https://pleiades.stoa.org/places/413320,PIR P 0278
+PLIN_SEN_074,Flavius Apjer'),Unknown,Unknown,Other / Unknown,Unknown,Quaestor,,No,0,No,5,5,,,,,
+PLIN_SEN_044,"(Calvisius) Ruso (Julius Frontinus, P.)",Gallia Narbonensis,Gaul,Gaul (Gallia),Gallia Narbonensis,Consul suffectus,79,Yes,2,No,5,5,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,
+PLIN_SEN_138,"Pomponius Secundus, [?P. Calvjisius Sabinus)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,44,No,0,Yes,5,5,,,,,PIR P 0754
+PLIN_SEN_005,"Afranius Dexter, (Cn.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,105,No,0,No,5,5,,,,,PIR A 0442
+PLIN_SEN_124,"Murena, (L. Licinius)",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),62 BC,No,0,No,5,5,,,,,
+PLIN_SEN_061,"Domitius Afer, (Cn.)",Gallia Narbonensis,Gaul,Gaul (Gallia),Nemausus,Consul suffectus,39,No,0,Yes,5,5,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,PIR D 0126
+PLIN_SEN_170,Tullius Justus heading of,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,152,No,0,No,4,4,,,,,PIR D 0016
+PLIN_SEN_033,"Caecilius Strabo, C.",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,105,No,0,No,4,4,,,,,PIR C 0085
+PLIN_SEN_176,"(Valerius) Catullus Messal(l)inus, (L.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Verona,Consul ordinarius,73,No,0,Yes,4,4,45.442151,10.995716,"45.442151,10.995716",https://pleiades.stoa.org/places/383816,PIR V1 0139
+PLIN_SEN_131,"(Pedanius) Fuscus Salinator, (Cn.?)",Hispania,Hispania,Other / Unknown,Barcino,Consul suffectus,,No,0,No,3,4,41.387911,2.169911,"41.387911,2.169911",https://pleiades.stoa.org/places/246343,PIR P 0199
+PLIN_SEN_113,"Maesius (M.f. Vot.) Maximus, (M.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Bergomum,Senator (rank unspecified),,Yes,2,No,3,4,45.694909,9.669949,"45.694909,9.669949",https://pleiades.stoa.org/places/383589,PIR M 0077
+PLIN_SEN_103,"Lappius Maximus, (A. Bucius)",Unknown,Unknown,Other / Unknown,Unknown,Consul II/III,86,No,0,No,4,4,,,,,PIR L 0084
+PLIN_SEN_023,"(Attius L. f. Volt.) Suburanus (Aemilianus, Sex.)",Gallia Narbonensis,Gaul,Gaul (Gallia),Vienna,Consul II/III,101,No,0,No,4,4,45.52451,4.875982,"45.524510,4.875982",https://pleiades.stoa.org/places/167719,PIR A 1366
+PLIN_SEN_160,"Sosius Senecio, (Q.)",Unknown,Unknown,Other / Unknown,Unknown,Consul II/III,99,Yes,2,No,3,4,,,,,PIR S1 0560
+PLIN_SEN_071,"Fabricius Veiento, (A. Didius Gallus)",Unknown,Unknown,Other / Unknown,Unknown,Consul II/III,,No,0,Yes,4,4,,,,,PIR F 0091
+PLIN_SEN_091,Julius Naso,Gallia Comata / Tres Galliae,Gaul,Gaul (Gallia),Gallia,Quaestor,,Yes,1,No,4,4,46.360953,1.670614,"46.360953,1.670614",https://pleiades.stoa.org/places/993,PIR I 0437
+PLIN_SEN_049,Cluvius (Rufus),Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,4,4,,,,,
+PLIN_SEN_154,Sertorius Severus,Unknown,Unknown,Other / Unknown,Unknown,Quaestor,,No,0,No,4,4,,,,,PIR S1 0397
+PLIN_SEN_179,"Velius (PVettius) Paulus, (?L.) (Jicos, suff. 81)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,81,No,0,No,4,4,,,,,PIR V1 0227
+PLIN_SEN_152,"Sentius Augurinus, (Q. Gellius)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Verona,Proconsul,,No,0,No,4,4,45.442151,10.995716,"45.442151,10.995716",https://pleiades.stoa.org/places/383816,PIR G 0135
+PLIN_SEN_019,"Asinius Gallus, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,,No,0,No,3,3,,,,,PIR A 1228
+PLIN_SEN_077,Helvidius,Unknown,Unknown,Other / Unknown,Unknown,Quaestor,,No,0,No,3,3,,,,,PIR H 0060
+PLIN_SEN_130,"Passienus (Equi[], C. Sallustius) Crispus",Unknown,Unknown,Other / Unknown,Unknown,Consul II/III,27,No,0,No,3,3,,,,,PIR P 0146
+PLIN_SEN_022,Attius Clemens i IO* (on philosopher Euphrates),Gallia Narbonensis,Gaul,Gaul (Gallia),Gallia Narbonensis,Quaestor,,Yes,1,No,3,3,43.843116,4.354169,"43.843116,4.354169",https://pleiades.stoa.org/places/148142,PIR A 1352
+PLIN_SEN_021,"Asinius Rufus, (L.?)",Africa,Africa,Other / Unknown,Africa (Carthago),Praetor,,No,0,No,3,3,36.853056,10.323056,"36.853056,10.323056",https://pleiades.stoa.org/places/314921,PIR A 1248
+PLIN_SEN_024,"Avidius Nigrinus, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Proconsul,,No,0,No,3,3,,,,,PIR A 1407
+PLIN_SEN_076,"Helvidius (Priscus, C.)",Unknown,Unknown,Other / Unknown,Unknown,Praetor,,No,0,No,3,3,,,,,PIR H 0059
+PLIN_SEN_094,"Julius (C.f. Gal.) Tiro (Gaetulicus, C.)",Hispania,Hispania,Other / Unknown,Hispania (Tarraco),Praetor,,No,0,No,3,3,41.116892,1.258338,"41.116892,1.258338",https://pleiades.stoa.org/places/246349,PIR I 0603
+PLIN_SEN_096,Junius Avitus,Unknown,Unknown,Other / Unknown,Unknown,Aedile,,Yes,1,No,3,3,,,,,PIR I 0731
+PLIN_SEN_081,Herennius Severus,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,3,3,,,,,PIR H 0130
+PLIN_SEN_058,"Curtilius Mancia, (T.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,3,3,,,,,PIR C 1605
+PLIN_SEN_109,"Licinius Sura, (L.)",Hispania,Hispania,Other / Unknown,Tarraco,Consul II/III,93,Yes,2,No,2,3,41.116892,1.258338,"41.116892,1.258338",https://pleiades.stoa.org/places/246349,PIR L 0253
+PLIN_SEN_014,Armenius Brocchus,Unknown,Unknown,Other / Unknown,Unknown,Proconsul,,No,0,No,3,3,,,,,PIR A 1057
+PLIN_SEN_180,Vellerns Blaesus,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,3,3,,,,,
+PLIN_SEN_065,"Erucius (Clarus), Sex.",Unknown,Unknown,Other / Unknown,Unknown,Consul II/III,117,No,0,No,3,3,,,,,PIR E 0096
+PLIN_SEN_018,Asinius Bassus,Unknown,Unknown,Other / Unknown,Unknown,Quaestor,,No,0,No,3,3,,,,,PIR A 1224
+PLIN_SEN_042,"(Calpurnius) Piso (Licinianus, L.), Galba's adopted son",Unknown,Unknown,Other / Unknown,Unknown,Quaestor,,No,0,No,3,3,,,,,PIR C 0300
+PLIN_SEN_172,Tutilius,Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,135,No,0,No,2,2,,,,,
+PLIN_SEN_159,Silius Proculus,Unknown,Unknown,Other / Unknown,Unknown,Consul II/III,109,Yes,1,No,2,2,,,,,PIR I 0497
+PLIN_SEN_149,Satrius Rufus,Unknown,Unknown,Other / Unknown,Unknown,Quaestor,,Yes,1,No,2,2,,,,,PIR S 0197
+PLIN_SEN_093,"Julius Sparsus, (?Sex.) (?the cos. suff. 88)",Hispania,Hispania,Other / Unknown,Hispania (Tarraco),Consul suffectus,88,Yes,2,No,1,2,41.116892,1.258338,"41.116892,1.258338",https://pleiades.stoa.org/places/246349,PIR I 0586
+PLIN_SEN_104,Larcius Licinus,Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),,No,0,No,2,2,,,,,PIR L 0095
+PLIN_SEN_004,"Acutius Nerva, (Q.)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Narnia,Consul suffectus,100,No,0,No,2,2,42.518764,12.515683,"42.518764,12.515683",https://pleiades.stoa.org/places/413225,PIR A 0101
+PLIN_SEN_122,Montanus,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,81,Yes,1,No,2,2,,,,,PIR C 1616
+PLIN_SEN_064,"Egnatius Marcellinus, (M.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,116,No,0,No,2,2,,,,,PIR E 0024
+PLIN_SEN_046,"Cassius (Longinus), C.",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,30,No,0,No,2,2,,,,,
+PLIN_SEN_111,Lustricius Bruttianus,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,2,2,,,,,PIR L 0446
+PLIN_SEN_009,"Annìus Bassus, (L.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,2,2,,,,,PIR A 0637
+PLIN_SEN_038,"Calpurnius Macer (Caulius Rufus, P.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Comum,Consul suffectus,103,Yes,1,No,2,2,45.81192,9.085784,"45.811920,9.085784",https://pleiades.stoa.org/places/383627,PIR C 0273
+PLIN_SEN_016,"(Arruntius Camillus) Scribonianus, (L.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,32,No,0,No,2,2,,,,,PIR A 1140
+PLIN_SEN_034,"Caecina Paetus, (A.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Patavium,Consul suffectus,37,No,0,No,2,2,45.409561,11.876975,"45.409561,11.876975",https://pleiades.stoa.org/places/393473,PIR C 0103
+PLIN_SEN_100,"Juventius (P. f. [V]el.) Celsus, (T. Aufidius Hoenius Severianus, P.)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Picenum (Firmum),Consul II/III,,No,0,No,2,2,43.161077,13.716826,"43.161077,13.716826",https://pleiades.stoa.org/places/413135,PIR I 0882
+PLIN_SEN_037,"Calpurnius (Quir.) Flaccus, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),,Yes,1,No,1,1,,,,,PIR C 0265
+PLIN_SEN_155,"Servilius Calvus, P.",Unknown,Unknown,Other / Unknown,Unknown,Proconsul,,No,0,No,1,1,,,,,PIR S1 0412
+PLIN_SEN_156,"(Servilius) Nonianus, (M.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,35,No,0,No,1,1,,,,,
+PLIN_SEN_127,Nonius,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,1,1,,,,,PIR P 0939
+PLIN_SEN_001,Accius Sura,Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Aquileia,Praetor,,No,0,No,1,1,45.769631,13.370946,"45.769631,13.370946",https://pleiades.stoa.org/places/187290,PIR A 0028
+PLIN_SEN_161,Suburanus,Gallia Narbonensis,Gaul,Gaul (Gallia),Vienna,Consul II/III,,No,0,No,1,1,45.52451,4.875982,"45.524510,4.875982",https://pleiades.stoa.org/places/167719,PIR A 1366
+PLIN_SEN_075,Gallus (1),Unknown,Unknown,Other / Unknown,Unknown,Proconsul,,No,0,No,1,1,,,,,
+PLIN_SEN_066,"Fabius Justus, (L.)",Hispania,Hispania,Other / Unknown,Hispania (Tarraco),Consul suffectus,102,Yes,1,No,1,1,41.116892,1.258338,"41.116892,1.258338",https://pleiades.stoa.org/places/246349,PIR F 0041
+PLIN_SEN_164,"Tasc(i)us, husband of Rectina, q.v.",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,71,No,0,No,1,1,,,,,PIR P 0213
+PLIN_SEN_059,"Curtius Rufus, (Q.?)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,43,No,0,No,1,1,,,,,PIR C 1618
+PLIN_SEN_030,"(Bruttius) Praesens (L. Fulvius Rus[ticus], C.)",Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Comum,Consul II/III,103,Yes,1,No,1,1,45.81192,9.085784,"45.811920,9.085784",https://pleiades.stoa.org/places/383627,
+PLIN_SEN_084,Javolenus Priscus (C. Octavius Tidius Tossianus L.),Central & South Italy,Central/South Italy & Roma,Other / Unknown,Iguvium / Umbria,Consul suffectus,86,No,0,No,1,1,42.745301,12.73839,"42.745301,12.738390",https://pleiades.stoa.org/places/413320,PIR I 0014
+PLIN_SEN_078,(Helvidius),Unknown,Unknown,Other / Unknown,Unknown,Legatus Augusti,,No,0,No,1,1,,,,,
+PLIN_SEN_146,Sabinianus,Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),,Yes,1,No,1,1,,,,,
+PLIN_SEN_145,Rusticus,Hispania,Hispania,Other / Unknown,Baetica (Corduba),Consul suffectus,114,Yes,1,No,1,1,37.884683,-4.779171,"37.884683,-4.779171",https://pleiades.stoa.org/places/256128,PIR M 0521
+PLIN_SEN_099,Junius Pastor,Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Brixia,Consul ordinarius,163,No,0,No,1,1,45.539773,10.223135,"45.539773,10.223135",https://pleiades.stoa.org/places/383603,PIR I 0796
+PLIN_SEN_143,Romatius Firmus,Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Comum,Praetor,,Yes,1,No,1,1,45.81192,9.085784,"45.811920,9.085784",https://pleiades.stoa.org/places/383627,PIR R 0082
+PLIN_SEN_136,"Pompeius Magnus, (Cn.)",Unknown,Unknown,Other / Unknown,Unknown,Quaestor,70,No,0,No,1,1,,,,,PIR P 0630
+PLIN_SEN_115,Maximus (3),Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),,Yes,1,No,1,1,,,,,PIR M 0423
+PLIN_SEN_039,"Calpurnius Piso, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,,No,0,No,1,1,,,,,PIR C 0285
+PLIN_SEN_174,Ummidius Durmius Quadratus,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,0,0,,,,,PIR V1 0600
+PLIN_SEN_029,"Bittius Proculus, (Q. Fulvius Gillo)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,98,No,0,No,0,0,,,,,PIR F 0544
+PLIN_SEN_173,"(Ulpius) Traianus, (M.)",Hispania,Hispania,Other / Unknown,Italica,Consul suffectus,70,No,0,No,0,0,37.44186,-6.043912,"37.441860,-6.043912",https://pleiades.stoa.org/places/256231,
+PLIN_SEN_017,Arulenus Rusticus.,Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Brixia,Consul suffectus,,No,0,No,0,0,45.539773,10.223135,"45.539773,10.223135",https://pleiades.stoa.org/places/383603,PIR I 0730
+PLIN_SEN_011,Anteius Rufus,Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,0,0,,,,,PIR A 0731
+PLIN_SEN_007,Anicius Maximus,Greek East,Greek East,Other / Unknown,Antiochia,Proconsul,,No,0,No,0,0,36.215887,36.176842,"36.215887,36.176842",https://pleiades.stoa.org/places/658381,PIR A 0604
+PLIN_SEN_006,Ammius Flaccus,Unknown,Unknown,Other / Unknown,Unknown,Praetor,,No,0,No,0,0,,,,,PIR A 0562
+PLIN_SEN_128,Octavius Avitus,Unknown,Unknown,Other / Unknown,Unknown,Proconsul,,No,0,No,0,0,,,,,PIR O 0026
+PLIN_SEN_056,Cornutus Tertullus.,Greek East,Greek East,Other / Unknown,Perge,Consul suffectus,,No,0,No,0,0,36.964466,30.853259,"36.964466,30.853259",https://pleiades.stoa.org/places/639048,PIR I 0273
+PLIN_SEN_162,"(Sulpicius) Camerinus, (Q.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,46,No,0,No,0,0,,,,,
+PLIN_SEN_067,"Fabius Postuminus, (C.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,0,0,,,,,PIR F 0054 (= P1 0657)
+PLIN_SEN_068,Fabius Valens (1),Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,0,0,,,,,PIR F 0068
+PLIN_SEN_069,Fabius Valens (2),Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,,No,0,No,0,0,,,,,PIR F 0068
+PLIN_SEN_072,"Fadius Rufinus, (L.)",Unknown,Unknown,Other / Unknown,Unknown,Consul suffectus,113,No,0,No,0,0,,,,,PIR F 0099
+PLIN_SEN_073,"Flavius (Fabius?) Aper, (M.?)",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),,No,0,No,0,0,,,,,PIR F 0206
+PLIN_SEN_148,"Satrius Abascantus, L.",Unknown,Unknown,Other / Unknown,Unknown,Senator (rank unspecified),,No,0,No,0,0,,,,,PIR S 0194
+PLIN_SEN_141,Publicius Certus,Italia Transpadana / North Italy,North Italy,North Italy (Transpadana / Cisalpina),Aquileia,Consul suffectus,120,No,0,No,0,0,45.769631,13.370946,"45.769631,13.370946",https://pleiades.stoa.org/places/187290,PIR P 1040
+PLIN_SEN_101,"Laberius Maximus, (M.')",Unknown,Unknown,Other / Unknown,Unknown,Consul II/III,87,No,0,No,0,0,,,,,PIR L 0009
+PLIN_SEN_105,"Larcius Macedo, (A.?)",Unknown,Unknown,Other / Unknown,Unknown,Praetor,,No,0,No,0,0,,,,,PIR L 0097
+PLIN_SEN_107,"(Licinius) Crassus (Frugi), (M.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,64,No,0,No,0,0,,,,,PIR L 0191
+PLIN_SEN_119,Mettius Modestus,Gallia Narbonensis,Gaul,Gaul (Gallia),Arelate,Consul suffectus,82,No,0,No,0,0,43.677616,4.630799,"43.677616,4.630799",https://pleiades.stoa.org/places/148217,PIR M 0565
+PLIN_SEN_121,"Minicius Rufus, (L.)",Unknown,Unknown,Other / Unknown,Unknown,Consul ordinarius,88,No,0,No,0,0,,,,,PIR M 0627
+PLIN_SEN_125,"Neratius Marcellus, (L.)",Central & South Italy,Central/South Italy & Roma,Other / Unknown,Saepinum,Consul II/III,95,No,0,No,0,0,41.433541,14.617557,"41.433541,14.617557",https://pleiades.stoa.org/places/433073,PIR N 0055
+PLIN_SEN_157,"Servilius Pudens, (Q.)",Africa,Africa,Other / Unknown,Africa (Carthago),Proconsul,,No,0,No,0,0,36.853056,10.323056,"36.853056,10.323056",https://pleiades.stoa.org/places/314921,PIR S1 0423

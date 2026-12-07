@@ -1,0 +1,37 @@
+{
+  "total_pliny_senators": 185,
+  "by_era": {
+    "Contemporary_Imperial": 154,
+    "Earlier_Imperial": 20,
+    "Republican": 11
+  },
+  "correspondents_count": 53,
+  "geocoded_count": 79,
+  "focus_groups": {
+    "Other / Unknown": 144,
+    "North Italy (Transpadana / Cisalpina)": 27,
+    "Gaul (Gallia)": 14
+  },
+  "origin_regions": {
+    "Unknown": 106,
+    "Italia Transpadana / North Italy": 27,
+    "Central & South Italy": 14,
+    "Hispania": 14,
+    "Gallia Narbonensis": 13,
+    "Greek East": 6,
+    "Sicilia / Sardinia": 2,
+    "Africa": 2,
+    "Gallia Comata / Tres Galliae": 1
+  },
+  "also_tacitus_delator_count": 8,
+  "also_tacitus_delator_names": [
+    "(Aquillius) Regulus, M.",
+    "Baebius Massa",
+    "Domitius Afer, (Cn.)",
+    "Fabricius Veiento, (A. Didius Gallus)",
+    "Julius Candidus (Marius Celsus, Ti.)",
+    "Pomponius Secundus, [?P. Calvjisius Sabinus)",
+    "Silius Italicus, (Ti. Catius Asconius)",
+    "(Valerius) Catullus Messal(l)inus, (L.)"
+  ]
+}

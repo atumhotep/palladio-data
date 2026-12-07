@@ -1,0 +1,221 @@
+{
+  "total_imperial_senators_nodes": 174,
+  "total_edges": 550,
+  "edges_by_type": {
+    "Co_Mentioned_in_Letter": 404,
+    "Addressee_Mentioned": 93,
+    "Direct_Correspondence": 53
+  },
+  "edges_by_interaction_category": {
+    "Literary_Intellectual_Exchange": 217,
+    "Judicial_Trial": 216,
+    "Recommendation_Patronage": 67,
+    "Kinship_Marriage_Guardianship": 47,
+    "Personal_Amicitia": 3
+  },
+  "gaul_north_italy_core_edges_total": 56,
+  "gaul_north_italy_by_region_pair": {
+    "Gaul ↔ North Italy (Cross-Regional)": 26,
+    "North Italy ↔ North Italy (Intra-Regional)": 25,
+    "Gaul ↔ Gaul (Intra-Regional)": 5
+  },
+  "gaul_north_italy_by_category": {
+    "Literary_Intellectual_Exchange": 22,
+    "Judicial_Trial": 13,
+    "Kinship_Marriage_Guardianship": 11,
+    "Recommendation_Patronage": 10
+  },
+  "top_15_hubs_in_gaul_nitaly": [
+    {
+      "Label": "Plinius (L. f. Ouf. Caecilius) Secundus, C.",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Comum",
+      "degree": 53,
+      "weighted_degree": 112,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Cornelius Tacitus (Ca[], P.?)",
+      "short_region": "Gaul",
+      "birthplace_or_origin": "Gallia Narbonensis",
+      "degree": 25,
+      "weighted_degree": 35,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Julius Bassus, (C.), proconsul of Pontus-Bithynia ca. AD 100-101 his trial for corruption, and defence by P. described a",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Italia Transpadana",
+      "degree": 22,
+      "weighted_degree": 23,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Verginius Rufus, (L.)",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Mediolanum",
+      "degree": 18,
+      "weighted_degree": 19,
+      "highest_office": "Consul ordinarius"
+    },
+    {
+      "Label": "Baebius Macer, (Q.)",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Italia Transpadana",
+      "degree": 16,
+      "weighted_degree": 17,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Cornelius (C. f. Vot.) Minicianus, (C.)",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Bergomum",
+      "degree": 13,
+      "weighted_degree": 17,
+      "highest_office": "Quaestor"
+    },
+    {
+      "Label": "(Julius) Sabinus",
+      "short_region": "Gaul",
+      "birthplace_or_origin": "Gallia Narbonensis",
+      "degree": 9,
+      "weighted_degree": 14,
+      "highest_office": "Consul II/III"
+    },
+    {
+      "Label": "Valerius Paulinus, (C.)",
+      "short_region": "Gaul",
+      "birthplace_or_origin": "Forum Iulii",
+      "degree": 10,
+      "weighted_degree": 13,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Minicius (L.f. Pap.) Fundanus, (C.)",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Ticinum",
+      "degree": 9,
+      "weighted_degree": 12,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Julius Ferox, (Ti.)",
+      "short_region": "Gaul",
+      "birthplace_or_origin": "Gallia Narbonensis",
+      "degree": 12,
+      "weighted_degree": 12,
+      "highest_office": "Consul"
+    },
+    {
+      "Label": "Corellius Rufus, (Q.)",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Laus Pompeia",
+      "degree": 11,
+      "weighted_degree": 12,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Calvisius Rufus, C., from Comum",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Comum",
+      "degree": 10,
+      "weighted_degree": 11,
+      "highest_office": "Legatus Augusti"
+    },
+    {
+      "Label": "Metilius (MSS: 'Maecilius') (Sabinus) Nepos, (P.)",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Novaria",
+      "degree": 7,
+      "weighted_degree": 11,
+      "highest_office": "Consul suffectus"
+    },
+    {
+      "Label": "Julius Frontinus, (Sex.)",
+      "short_region": "Gaul",
+      "birthplace_or_origin": "Gallia Narbonensis",
+      "degree": 10,
+      "weighted_degree": 10,
+      "highest_office": "Quaestor"
+    },
+    {
+      "Label": "Junius Mauricus, Stoic senator",
+      "short_region": "North Italy",
+      "birthplace_or_origin": "Brixia",
+      "degree": 7,
+      "weighted_degree": 10,
+      "highest_office": "Quaestor"
+    }
+  ],
+  "tacitus_latin_mentions_of_gaul_nitaly_senators": {
+    "Verginius Rufus": {
+      "total": 22,
+      "Historiae": 19,
+      "Annales": 3
+    },
+    "Domitius Afer": {
+      "total": 5,
+      "Dialogus": 1,
+      "Annales": 4
+    },
+    "Valerius Asiaticus": {
+      "total": 14,
+      "Historiae": 8,
+      "Annales": 6
+    },
+    "Thrasea Paetus": {
+      "total": 38,
+      "Agricola": 1,
+      "Historiae": 6,
+      "Annales": 31
+    },
+    "Caecina Paetus": {
+      "total": 32,
+      "Agricola": 1,
+      "Historiae": 1,
+      "Annales": 30
+    },
+    "Silius Italicus": {
+      "total": 1,
+      "Historiae": 1
+    },
+    "Vestricius Spurinna": {
+      "total": 6,
+      "Historiae": 6
+    },
+    "Catullus Messalinus": {
+      "total": 37,
+      "Agricola": 1,
+      "Annales": 36
+    },
+    "Julius Agricola": {
+      "total": 50,
+      "Agricola": 49,
+      "Dialogus": 1
+    },
+    "Julius Frontinus": {
+      "total": 3,
+      "Agricola": 1,
+      "Historiae": 2
+    },
+    "Arulenus Rusticus": {
+      "total": 3,
+      "Agricola": 1,
+      "Historiae": 1,
+      "Annales": 1
+    },
+    "Junius Mauricus": {
+      "total": 2,
+      "Agricola": 1,
+      "Historiae": 1
+    },
+    "Arrius Antoninus": {
+      "total": 1,
+      "Historiae": 1
+    },
+    "Valerius Paulinus": {
+      "total": 1,
+      "Historiae": 1
+    }
+  }
+}
